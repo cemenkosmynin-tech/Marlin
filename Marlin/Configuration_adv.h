@@ -61,6 +61,8 @@
 #define WATCH_TEMP_INCREASE 2
 #define WATCH_BED_TEMP_PERIOD 60
 #define WATCH_BED_TEMP_INCREASE 2
+#define THERMAL_PROTECTION_HYSTERESIS 4
+#define THERMAL_PROTECTION_BED_HYSTERESIS 2
 
 //===========================================================================
 //============================= УРОВЕНЬ СТОЛА ===============================
