@@ -1,0 +1,22 @@
+name: Build Marlin
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install PlatformIO
+        run: pip install platformio
+      - name: Build
+        run: pio run -e LPC1768
+      - name: Upload firmware
+        uses: actions/upload-artifact@v4
+        with:
+          name: firmware-LPC1768
+          path: .pio/build/LPC1768/firmware.bin
