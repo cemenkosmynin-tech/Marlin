@@ -75,8 +75,8 @@
 //===========================================================================
 //============================= ПРОЧЕЕ ======================================
 //===========================================================================
-#define BABYSTEP_ZPROBE_GFX_OVERLAY
-#define GRID_MAX_POINTS_X 3
+#define BABYSTEP_GFX_OVERLAY
+//#define GRID_MAX_POINTS_X 3
 #define GRID_MAX_POINTS_Y GRID_MAX_POINTS_X
 #define BABYSTEP_GFX_OVERLAY
 
