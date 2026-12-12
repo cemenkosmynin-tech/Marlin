@@ -5,6 +5,7 @@
 #define CONFIGURATION_ADV_H_VERSION 02010301
 #define MIN_STEPS_PER_SEGMENT 6
 #define MANUAL_FEEDRATE { 50*60, 50*60, 4*60, 60 }
+#define HOMING_BUMP_DIVISOR { 2, 2, 4 }
 
 //===========================================================================
 //========================== ДРАЙВЕРЫ ШАГОВЫХ ДВИГАТЕЛЕЙ ====================
