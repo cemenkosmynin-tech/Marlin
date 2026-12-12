@@ -63,6 +63,8 @@
 #define WATCH_BED_TEMP_INCREASE 2
 #define THERMAL_PROTECTION_HYSTERESIS 4
 #define THERMAL_PROTECTION_BED_HYSTERESIS 2
+#define BUFSIZE 4
+#define MAX_CMD_SIZE 96
 
 //===========================================================================
 //============================= УРОВЕНЬ СТОЛА ===============================
