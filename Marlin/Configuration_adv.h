@@ -84,6 +84,6 @@
 #define BABYSTEP_GFX_OVERLAY
 
 // Фильтрация шума концевиков
-#define ENDSTOP_NOISE_THRESHOLD
+#define ENDSTOP_NOISE_THRESHOLD 2
 
 // Скорость меню/быстрая прокрутка статистики не трогаем
