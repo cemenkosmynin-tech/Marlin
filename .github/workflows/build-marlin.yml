@@ -1,4 +1,5 @@
-name: Build Marlin
+name: SKR13 сборка
+
 
 on:
   workflow_dispatch: {}
