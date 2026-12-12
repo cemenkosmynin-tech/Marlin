@@ -2,7 +2,7 @@
  * Marlin 2.1.x — Tronxy X5SA + SKR V1.3 + TMC2208 (UART) + Volcano
  * Файл кладётся в папку Marlin/ (заменяет Marlin/Configuration_adv.h)
  */
-#define CONFIGURATION_ADV_H_VERSION 020103
+#define CONFIGURATION_ADV_H_VERSION 02010301
 #define MIN_STEPS_PER_SEGMENT 6
 
 //===========================================================================
