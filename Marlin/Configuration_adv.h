@@ -3,16 +3,17 @@
  * Файл кладётся в папку Marlin/ (заменяет Marlin/Configuration_adv.h)
  */
 #define CONFIGURATION_ADV_H_VERSION 020103
+#define MIN_STEPS_PER_SEGMENT 6
 
 //===========================================================================
 //========================== ДРАЙВЕРЫ ШАГОВЫХ ДВИГАТЕЛЕЙ ====================
 //===========================================================================
 // TMC2208 по UART. Если провода UART НЕ припаяны к драйверам —
 // замени TMC2208 на TMC2208_STANDALONE во всех четырёх строках.
-#define X_DRIVER_TYPE  TMC2208
-#define Y_DRIVER_TYPE  TMC2208
-#define Z_DRIVER_TYPE  TMC2208
-#define E0_DRIVER_TYPE TMC2208
+//#define X_DRIVER_TYPE  TMC2208
+//#define Y_DRIVER_TYPE  TMC2208
+//#define Z_DRIVER_TYPE  TMC2208
+//#define E0_DRIVER_TYPE TMC2208
 
 //===========================================================================
 //======================= НАСТРОЙКИ TMC2208 (UART) ==========================
