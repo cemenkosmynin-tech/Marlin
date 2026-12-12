@@ -10,10 +10,10 @@
 //===========================================================================
 // TMC2208 по UART. Если провода UART НЕ припаяны к драйверам —
 // замени TMC2208 на TMC2208_STANDALONE во всех четырёх строках.
-//#define X_DRIVER_TYPE  TMC2208
-//#define Y_DRIVER_TYPE  TMC2208
-//#define Z_DRIVER_TYPE  TMC2208
-//#define E0_DRIVER_TYPE TMC2208
+#define X_DRIVER_TYPE  TMC2208_STANDALONE
+#define Y_DRIVER_TYPE  TMC2208_STANDALONE
+#define Z_DRIVER_TYPE  TMC2208_STANDALONE
+#define E0_DRIVER_TYPE TMC2208_STANDALONE
 
 //===========================================================================
 //======================= НАСТРОЙКИ TMC2208 (UART) ==========================
